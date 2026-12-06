@@ -1,0 +1,8 @@
+file_format: "1"
+id: xiao_macropad
+name: XIAO Macropad
+type: shield
+requires: [xiao_ble]
+features:
+  - keys
+  - encoder
