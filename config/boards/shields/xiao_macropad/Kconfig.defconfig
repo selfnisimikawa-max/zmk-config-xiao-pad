@@ -1,0 +1,6 @@
+if SHIELD_XIAO_MACROPAD
+
+config ZMK_KEYBOARD_NAME
+    default "XIAO Macropad"
+
+endif
